@@ -1,0 +1,35 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+*-err.txt
+crash-*.txt
+gpu_diag.txt
+
+# Dependency directories
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Vite/Electron build output
+dist/
+release/
+out/
+# build/ holds installer assets (icon, NSIS script, banners) and is tracked on purpose
+.vite/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Dev Tools Scratch
+dev-tools/scratch/
+
+# Python scraper build output
+bin/
+build_py/
+
+# Local one-off icon script (contains machine-specific paths)
+build/convert-icon.ps1
